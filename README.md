@@ -8,7 +8,8 @@
 demo:
  - [house原始版本](https://mroject.github.io/viewHome.html)
  - [house修订版本](https://mroject.github.io/fix1/viewHome.html)
- - [house候选版本](https://mroject.github.io/4fianl/viewHome.html)
+ - [house候选4f版本](https://mroject.github.io/4fianl/viewHome.html)
+ - [house候选4e版本](https://mroject.github.io/4finale/viewHome.html)
 
 
 
